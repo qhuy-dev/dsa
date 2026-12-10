@@ -25,6 +25,9 @@ public class Bai02 {
 				return Math.abs(x) - Math.abs(y);
 			}
 		});
+		
+		//Cách 2
+		Collections.sort(a, (x, y) -> Integer.compare(Math.abs(x), Math.abs(y)));
 		for(int x : a) System.out.print(x + " ");
 	}
 }

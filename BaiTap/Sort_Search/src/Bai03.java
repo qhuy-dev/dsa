@@ -2,11 +2,24 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Bai03 {
+	public static int SumDigit(int n)
+	{
+		int sum = 0;
+		while(n != 0)
+		{
+			int digit = n % 10;
+			sum += digit;
+			n /= 10;
+		}
+		return sum;
+	}
+	
 	public static void main(String[] args) {
 		/*
-		 * Bài 1. Các số khác nhau trong mảng
-		 * Cho mảng số nguyên gồm N phần tử. 
-		 * Hãy đếm xem mảng có bao nhiêu phần tử riêng biệt.
+		 * Bài 3. Sắp xếp theo tổng chữ số
+		 * Cho mảng số nguyên A[] có N phần tử, 
+		 * hãy sắp xếp các phần tử trong mảng theo thứ tự tổng chữ số tăng dần,
+		 * nếu 2 số có cùng tổng chữ số, thì số nào nhỏ hơn sẽ được in trước.   
 		 */
 		Scanner sc = new Scanner(System.in);
 		ArrayList<Integer> a = new ArrayList<>();
@@ -15,6 +28,6 @@ public class Bai03 {
 		{
 			a.add(sc.nextInt());
 		}
-		
+		System.out.println(SumDigit(n));
 	}
 }
