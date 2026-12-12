@@ -1,4 +1,6 @@
+package Sort_Search;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.Scanner;
 
 public class Bai03 {
@@ -28,6 +30,21 @@ public class Bai03 {
 		{
 			a.add(sc.nextInt());
 		}
-		System.out.println(SumDigit(n));
+		Collections.sort(a, (x, y) -> {
+			int sx = SumDigit(x);
+			int sy = SumDigit(y);
+			if(sx != sy)
+			{
+				return Integer.compare(sx, sy);
+			}
+			return Integer.compare(x,  y);
+		});
+		StringBuilder sb = new StringBuilder();
+		for(int x : a)
+		{
+			sb.append(x).append(" ");
+		}
+		System.out.println(sb.toString().trim());
+		
 	}
 }
